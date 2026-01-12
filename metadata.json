@@ -1,0 +1,8 @@
+{
+  "name": "EP Health - Plataforma de Saúde Integrada",
+  "description": "Uma plataforma de saúde digital completa com gamificação RPG para pacientes e painel de gestão para equipes multidisciplinares (Médicos, Nutris, Treinadores e Psicólogos).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
